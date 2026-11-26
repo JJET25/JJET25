@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+
+![Descripción de la imagen](assets/BannerLinkedin.png )
+
 <!--
 **JJET25/JJET25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
