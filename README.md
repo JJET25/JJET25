@@ -28,7 +28,7 @@ I'm a software engineer from Mexico City. At **Oracle** I build web apps with Or
 
 **Cloud, DevOps & tools**
 
-![Cloud, DevOps and tools](https://go-skill-icons.vercel.app/api/icons?i=docker,podman,vercel,githubactions,git,github,vscode,pnpm,turborepo,claudecode)
+![Cloud, DevOps and tools](https://go-skill-icons.vercel.app/api/icons?i=docker,podman,vercel,githubactions,git,github,vscode,pnpm,turborepo,claudecode,codex)
 
 **Data & ML**
 
